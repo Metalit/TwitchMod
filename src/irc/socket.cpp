@@ -15,6 +15,8 @@
 
 #include "irc/socket.hpp"
 
+#include <fcntl.h>
+
 #include <iostream>
 
 #define MAXDATASIZE 4096
