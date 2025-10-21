@@ -26,7 +26,7 @@
 #include <netinet/in.h>
 #include <sys/socket.h>
 #include <sys/types.h>
-#define closesocket(s) close(s)
+#define closesocket(s)
 #define SOCKET_ERROR -1
 #define INVALID_SOCKET -1
 #endif
